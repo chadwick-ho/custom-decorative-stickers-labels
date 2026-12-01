@@ -4508,6 +4508,7 @@ if ($BaseUrl) {
     "- Custom label specification planner: $BaseUrl/label-specification-planner/",
     "",
     "Useful buyer guides:",
+    "- Custom Sticker Lead Time: Separate Release, Dispatch and Receipt: $BaseUrl/blog/custom-sticker-lead-time-milestones/",
     "- Sticker Gradient Artwork: Review the Color Transition: $BaseUrl/blog/sticker-gradient-artwork-review/",
     "- Sticker Shipment Protection: Confirm the Consignment and Scope: $BaseUrl/blog/sticker-shipment-protection-scope/",
     "- Sticker Inspection Lots: Define the Stock and Selection Unit: $BaseUrl/blog/sticker-inspection-lot-selection-unit/",

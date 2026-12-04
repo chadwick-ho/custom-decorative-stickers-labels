@@ -1689,6 +1689,7 @@ $blogBody += '<section class="section"><h2>Sticker Pilot Orders: Allocate Trial 
 $blogBody += '<section class="section"><h2>Sticker Inspection Lots: Define the Stock and Selection Unit</h2><p>Map the stock, physical selection unit and packing access before agreeing a lot inspection for a multi-design sticker delivery.</p><a href="/blog/sticker-inspection-lot-selection-unit/">Read the procurement guide</a></section>'
 $blogBody += '<section class="section"><h2>Sticker Shipment Protection: Confirm the Consignment and Scope</h2><p>Match a proposed shipment-protection arrangement to the actual sticker goods, value basis, route and named parties before dispatch.</p><a href="/blog/sticker-shipment-protection-scope/">Read the procurement guide</a></section>'
 $blogBody += '<section class="section"><h2>Sticker Gradient Artwork: Review the Color Transition</h2><p>Mark the intended gradient, compare the exact export and represented print, and retain the appearance decision before approving decorative sticker artwork.</p><a href="/blog/sticker-gradient-artwork-review/">Read the procurement guide</a></section>'
+$blogBody += '<section class="section"><h2>Counting Stickers by Weight: Check the Reference Unit</h2><p>Review the supplied unit, external tare, known reference and independent comparison before using a weight-derived sticker quantity for packing or receiving.</p><a href="/blog/sticker-counting-by-weight-reference/">Read the procurement guide</a></section>'
 $blogTitle = "Custom Sticker Blog | B2B Artwork and Product Guides"
 $blogDesc = "Practical B2B guides for custom sticker artwork, sticker sheets, die-cut stickers, packaging stickers, gift labels and promotional sticker planning."
 Page "/blog/" $blogTitle $blogDesc $blogBody $null @(@{ "@context"="https://schema.org"; "@type"="Blog"; name=$blogTitle; description=$blogDesc; url="$BaseUrl/blog/" })
@@ -4353,6 +4354,9 @@ $blogGuides = @(,@("/blog/sticker-shipment-protection-scope/","Sticker Shipment 
 Page "/blog/sticker-gradient-artwork-review/" "Sticker Gradient Artwork: Review the Color Transition" "Mark the intended gradient, compare the exact export and represented print, and retain the appearance decision before approving decorative sticker artwork." ""
 $blogGuides = @(,@("/blog/sticker-gradient-artwork-review/","Sticker Gradient Artwork: Review the Color Transition","Mark the intended gradient, compare the exact export and represented print, and retain the appearance decision before approving decorative sticker artwork.")) + @($blogGuides)
 
+Page "/blog/sticker-counting-by-weight-reference/" "Counting Stickers by Weight: Check the Reference Unit" "Review the supplied unit, external tare, known reference and independent comparison before using a weight-derived sticker quantity for packing or receiving." ""
+$blogGuides = @(,@("/blog/sticker-counting-by-weight-reference/","Counting Stickers by Weight: Check the Reference Unit","Review the supplied unit, external tare, known reference and independent comparison before using a weight-derived sticker quantity for packing or receiving.")) + @($blogGuides)
+
 $newGuideEntries = foreach ($article in $NewArticles) { ,@($article.Url, $article.Title, $article.Description) }
 $blogGuides = @($newGuideEntries) + @($blogGuides)
 
@@ -4508,6 +4512,7 @@ if ($BaseUrl) {
     "- Custom label specification planner: $BaseUrl/label-specification-planner/",
     "",
     "Useful buyer guides:",
+    "- Counting Stickers by Weight: Check the Reference Unit: $BaseUrl/blog/sticker-counting-by-weight-reference/",
     "- Custom Sticker Lead Time: Separate Release, Dispatch and Receipt: $BaseUrl/blog/custom-sticker-lead-time-milestones/",
     "- Sticker Gradient Artwork: Review the Color Transition: $BaseUrl/blog/sticker-gradient-artwork-review/",
     "- Sticker Shipment Protection: Confirm the Consignment and Scope: $BaseUrl/blog/sticker-shipment-protection-scope/",

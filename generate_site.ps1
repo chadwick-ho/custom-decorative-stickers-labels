@@ -4516,6 +4516,7 @@ if ($BaseUrl) {
     "- Custom label specification planner: $BaseUrl/label-specification-planner/",
     "",
     "Useful buyer guides:",
+    "- Kiss-Cut Label Depth: Review the Liner Before Release: $BaseUrl/blog/kiss-cut-label-depth-liner-review/",
     "- Label Adhesion Reports: Compare Peel, Tack and Shear: $BaseUrl/blog/label-adhesion-test-report-peel-tack-shear/",
     "- Before Folding a Sticker Sheet for a Kit: $BaseUrl/blog/sticker-sheet-folding-layout-review/",
     "- Counting Stickers by Weight: Check the Reference Unit: $BaseUrl/blog/sticker-counting-by-weight-reference/",

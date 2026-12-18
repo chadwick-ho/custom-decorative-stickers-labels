@@ -1692,6 +1692,7 @@ $blogBody += '<section class="section"><h2>Sticker Gradient Artwork: Review the 
 $blogBody += '<section class="section"><h2>Counting Stickers by Weight: Check the Reference Unit</h2><p>Review the supplied unit, external tare, known reference and independent comparison before using a weight-derived sticker quantity for packing or receiving.</p><a href="/blog/sticker-counting-by-weight-reference/">Read the procurement guide</a></section>'
 $blogBody += '<section class="section"><h2>Before Folding a Sticker Sheet for a Kit</h2><p>Identify which kit component folds, map the fold against the complete sticker sheet, and review opening and peeling before accepting a packing proposal.</p><a href="/blog/sticker-sheet-folding-layout-review/">Read the procurement guide</a></section>'
 $blogBody += '<section class="section"><h2>Gift Box Stickers: Review a Hand Placement Aid</h2><p>Compare a visual reference and a hand placement aid on the actual gift box. Check orientation, first contact and removal before ordering stickers.</p><a href="/blog/gift-box-sticker-hand-placement-guide/">Read the procurement guide</a></section>'
+$blogBody += '<section class="section"><h2>Coloring Sticker Sheets for Activity Kits</h2><p>Choose whether to color on the sheet, after placement or on a separate card. Use the actual tool and finished sticker to review the activity sequence.</p><a href="/blog/coloring-sticker-sheets-activity-sequence/">Read the procurement guide</a></section>'
 $blogTitle = "Custom Sticker Blog | B2B Artwork and Product Guides"
 $blogDesc = "Practical B2B guides for custom sticker artwork, sticker sheets, die-cut stickers, packaging stickers, gift labels and promotional sticker planning."
 Page "/blog/" $blogTitle $blogDesc $blogBody $null @(@{ "@context"="https://schema.org"; "@type"="Blog"; name=$blogTitle; description=$blogDesc; url="$BaseUrl/blog/" })
@@ -4365,6 +4366,9 @@ $blogGuides = @(,@("/blog/sticker-sheet-folding-layout-review/","Before Folding 
 Page "/blog/gift-box-sticker-hand-placement-guide/" "Gift Box Stickers: Review a Hand Placement Aid" "Compare a visual reference and a hand placement aid on the actual gift box. Check orientation, first contact and removal before ordering stickers." ""
 $blogGuides = @(,@("/blog/gift-box-sticker-hand-placement-guide/","Gift Box Stickers: Review a Hand Placement Aid","Compare a visual reference and a hand placement aid on the actual gift box. Check orientation, first contact and removal before ordering stickers.")) + @($blogGuides)
 
+Page "/blog/coloring-sticker-sheets-activity-sequence/" "Coloring Sticker Sheets for Activity Kits" "Choose whether to color on the sheet, after placement or on a separate card. Use the actual tool and finished sticker to review the activity sequence." ""
+$blogGuides = @(,@("/blog/coloring-sticker-sheets-activity-sequence/","Coloring Sticker Sheets for Activity Kits","Choose whether to color on the sheet, after placement or on a separate card. Use the actual tool and finished sticker to review the activity sequence.")) + @($blogGuides)
+
 $newGuideEntries = foreach ($article in $NewArticles) { ,@($article.Url, $article.Title, $article.Description) }
 $blogGuides = @($newGuideEntries) + @($blogGuides)
 
@@ -4520,6 +4524,7 @@ if ($BaseUrl) {
     "- Custom label specification planner: $BaseUrl/label-specification-planner/",
     "",
     "Useful buyer guides:",
+    "- Coloring Sticker Sheets for Activity Kits: $BaseUrl/blog/coloring-sticker-sheets-activity-sequence/",
     "- Gift Box Stickers: Review a Hand Placement Aid: $BaseUrl/blog/gift-box-sticker-hand-placement-guide/",
     "- Label issue evidence: $BaseUrl/blog/label-defect-report-evidence/",
     "- Kiss-Cut Label Depth: Review the Liner Before Release: $BaseUrl/blog/kiss-cut-label-depth-liner-review/",

@@ -1605,7 +1605,7 @@ $blogBody += '<section class="section"><h2>Labels per Roll</h2><p>Plan roll dist
 $blogBody += '<section class="section"><h2>Eco-Friendly Sticker Claims: Ask What the Evidence Covers</h2><p>Separate label component data, package assessments and marketing claims before approving eco-friendly sticker artwork.</p><a href="/blog/eco-friendly-sticker-evidence-check/">Read the procurement guide</a></section>'
 $blogBody += '<section class="section"><h2>Label Liner Recycling: Confirm the Collection Route First</h2><p>Identify spent label liner, confirm local collector acceptance and define separation before changing a label construction.</p><a href="/blog/label-liner-recycling-collection-check/">Read the procurement guide</a></section>'
 $blogBody += '<section class="section"><h2>Label Roll Splices: Agree the Requirement Before Release</h2><p>Agree whether supplied label roll splices are allowed, how they are identified and who confirms line requirements before release.</p><a href="/blog/label-roll-splice-requirements/">Read the procurement guide</a></section>'
-$blogBody += '<section class="section"><h2>Sticker Sheet Size: Approve the Whole Backing Before Layout</h2><p>Approve the finished backing outline, sleeve fit and sheet counting unit without shrinking already approved functional stickers.</p><a href="/blog/custom-sticker-sheet-size-backing/">Read the procurement guide</a></section>'
+$blogBody += '<section class="section"><h2>Custom Sticker Sheets: Backing Size and Later Use</h2><p>Approve complete backing size and receiving fit, then review the retained units if the buyer will divide the sheet later.</p><a href="/blog/custom-sticker-sheet-size-backing/">Read the procurement guide</a></section>'
 $blogBody += '<section class="section"><h2>Custom Sticker Lead Time: Separate Release, Dispatch and Receipt</h2><p>Separate artwork release, ready-to-dispatch and required receipt when discussing custom sticker lead time and unresolved dependencies.</p><a href="/blog/custom-sticker-lead-time-milestones/">Read the procurement guide</a></section>'
 $blogBody += '<section class="section"><h2>Second-Source Label Suppliers: Qualify Against One Baseline</h2><p>Qualify a second-source label proposal against a buyer-controlled baseline, identified differences and the actual application evidence.</p><a href="/blog/second-source-label-supplier-baseline/">Read the procurement guide</a></section>'
 $blogBody += '<section class="section"><h2>Sticker Overprint Review: Check the Output, Not Just the Screenshot</h2><p>Review the actual artwork export for overprint discrepancies and distinguish ordinary white objects from specified production white.</p><a href="/blog/sticker-overprint-output-review/">Read the procurement guide</a></section>'
@@ -3912,7 +3912,7 @@ Page "/blog/label-liner-recycling-collection-check/" "Label Liner Recycling: Con
 
 Page "/blog/label-roll-splice-requirements/" "Label Roll Splices: Agree the Requirement Before Release" "Agree whether supplied label roll splices are allowed, how they are identified and who confirms line requirements before release." ""
 
-Page "/blog/custom-sticker-sheet-size-backing/" "Sticker Sheet Size: Approve the Whole Backing Before Layout" "Approve the finished backing outline, sleeve fit and sheet counting unit without shrinking already approved functional stickers." ""
+Page "/blog/custom-sticker-sheet-size-backing/" "Custom Sticker Sheets: Backing Size and Later Use" "Approve complete backing size and receiving fit, then review the retained units if the buyer will divide the sheet later." ""
 
 Page "/blog/custom-sticker-lead-time-milestones/" "Custom Sticker Lead Time: Separate Release, Dispatch and Receipt" "Separate artwork release, ready-to-dispatch and required receipt when discussing custom sticker lead time and unresolved dependencies." ""
 
@@ -4188,7 +4188,7 @@ $blogGuides = @(,@("/blog/label-liner-recycling-collection-check/","Label Liner 
 
 $blogGuides = @(,@("/blog/label-roll-splice-requirements/","Label Roll Splices: Agree the Requirement Before Release","Agree whether supplied label roll splices are allowed, how they are identified and who confirms line requirements before release.")) + @($blogGuides)
 
-$blogGuides = @(,@("/blog/custom-sticker-sheet-size-backing/","Sticker Sheet Size: Approve the Whole Backing Before Layout","Approve the finished backing outline, sleeve fit and sheet counting unit without shrinking already approved functional stickers.")) + @($blogGuides)
+$blogGuides = @(,@("/blog/custom-sticker-sheet-size-backing/","Custom Sticker Sheets: Backing Size and Later Use","Approve complete backing size and receiving fit, then review the retained units if the buyer will divide the sheet later.")) + @($blogGuides)
 
 $blogGuides = @(,@("/blog/custom-sticker-lead-time-milestones/","Custom Sticker Lead Time: Separate Release, Dispatch and Receipt","Separate artwork release, ready-to-dispatch and required receipt when discussing custom sticker lead time and unresolved dependencies.")) + @($blogGuides)
 
@@ -4532,6 +4532,7 @@ if ($BaseUrl) {
     "- Custom label specification planner: $BaseUrl/label-specification-planner/",
     "",
     "Useful buyer guides:",
+    "- Custom Sticker Sheets: Backing Size and Later Use: $BaseUrl/blog/custom-sticker-sheet-size-backing/",
     "- Sticker Release Books: Review Storage and Later Use: $BaseUrl/blog/sticker-release-book-later-use/",
     "- Sticker Sheet Mailers and Postal Format Review: $BaseUrl/blog/sticker-sheet-mailer-postal-format/",
     "- Coloring Sticker Sheets for Activity Kits: $BaseUrl/blog/coloring-sticker-sheets-activity-sequence/",
